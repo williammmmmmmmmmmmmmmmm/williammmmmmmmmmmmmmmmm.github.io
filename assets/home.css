@@ -1,0 +1,109 @@
+:root{--paper:#faf9f5;--ink:#162e2a;--jade:#11594d;--amber:#aa652a;--line:#dcded5;--text:#40504b;--mute:#64726b;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;--serif:Georgia,"Times New Roman","Songti SC","Noto Serif CJK SC",serif}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);scroll-behavior:smooth;scroll-padding-top:34px}
+body,p,h1,h2,h3{margin:0}
+body{min-height:100vh;display:flex;flex-direction:column;background:radial-gradient(ellipse at 81% 21%,#e7efe869,transparent 40%),var(--paper)}
+main{flex:1}
+.frame{max-width:1130px;width:88%;margin-inline:auto}
+a,button{color:inherit;text-decoration:none;transition:color .15s,background .15s,box-shadow .15s}
+a:hover,button:hover{color:var(--amber)}
+a:focus-visible,button:focus-visible{outline:3px solid #c08040;outline-offset:4px}
+button{font:inherit;cursor:pointer;padding:0;border:0;background:none}
+.skip{position:absolute;top:-150px;left:5%;background:var(--paper);padding:8px 16px}
+.skip:focus-visible{top:1em;z-index:10}
+.head,nav,.brand,.github,.links a,footer,footer a,.topics,.heading,.type,.seek,.seek button,.seek span,.links{display:flex;align-items:center}
+.head{justify-content:space-between;min-height:82px;border-bottom:1px solid var(--line)}
+.brand{gap:13px;font-size:16px;font-weight:600;letter-spacing:.075em}
+.brand svg{width:34px;height:34px}
+nav{gap:32px;font-size:14px;font-weight:500}
+nav .lang{font-size:13px;color:var(--jade);line-height:1.4;border:1px solid #aebfb5;border-radius:60px;padding:7px 15px}
+.lang:hover{background:#dfebe2}
+.github,footer a{gap:3px}
+.intro{display:grid;grid-template-columns:1.1fr 1fr;gap:4.7%;align-items:center;padding:38px 0 42px}
+.art{width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:600}
+h1{display:flex;align-items:baseline;gap:23px;font-size:clamp(60px,5.5vw,80px);line-height:1.28;letter-spacing:.035em}
+h1 span{font-weight:400;color:var(--jade);font-size:clamp(29px,2.6vw,40px);letter-spacing:-.025em;font-style:italic}
+.topics{margin:16px 0 21px;gap:14px;color:var(--jade);font-weight:600;font-size:15px;line-height:1.75;letter-spacing:.075em}
+.topics i{width:4px;height:4px;border-radius:50%;background:#b78345;flex-shrink:0}
+.bio p{font-size:17px;color:var(--text);line-height:1.96;max-width:30em;letter-spacing:.01em;text-wrap:pretty}
+.heading{gap:17px;margin:0 0 22px;align-items:baseline}
+h2{font-size:26px;letter-spacing:.04em}
+.heading span{font-size:11px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.19em}
+.heading:after{content:"";flex:1;height:1px;background:var(--line);align-self:center}
+.project{display:grid;grid-template-columns:1.09fr 1fr;gap:4.3%;padding:23px 32px 23px 23px;border:1px solid #dedfd5;border-radius:18px;background:#fffffdfa;box-shadow:0 14px 40px #343b3210,0 1px 2px #343b3206;align-items:center;margin-bottom:28px}
+.media{border-radius:10px;overflow:hidden;position:relative;background:#0f1716;aspect-ratio:16/9;isolation:isolate}
+video{display:block;width:100%;height:100%;object-fit:contain}
+.play{display:flex;align-items:flex-end;position:absolute;inset:0;gap:12px;color:white;background:linear-gradient(0deg,#071714de,transparent 48%);padding:20px;text-shadow:0 1px 2px #152a20}
+.play span{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#fffcf4;color:#154838;transition:transform .2s}
+.play span svg{width:20px;height:20px}
+.play b,.play time{font-weight:500;font-size:14px;line-height:46px}
+.play time{margin-left:auto;font-size:13px;font-variant-numeric:tabular-nums;letter-spacing:.08em}
+.play:hover{color:white}
+.play:hover span{transform:scale(1.08);background:#f8db9c}
+.play:focus-visible{outline-offset:-6px}
+.type{font-size:13px;font-weight:600;color:var(--jade);letter-spacing:.05em;gap:12px}
+.type time{font-family:var(--sans);font-variant-numeric:tabular-nums;color:var(--amber)}
+.type span{height:12px;width:1px;background:#ced9d1}
+h3{font-size:32px;line-height:1.3;letter-spacing:.03em;margin:9px 0 13px}
+.writeup p{color:var(--text);font-size:15px;line-height:1.85}
+.seek{gap:21px;flex-wrap:wrap;margin-top:13px}
+.seek button{font-size:13px;gap:5px;color:#556962}
+.seek button:hover{color:var(--amber);text-decoration:underline;text-underline-offset:4px}
+.seek span{font-size:13px;gap:2px;font-variant-numeric:tabular-nums;color:var(--jade);font-weight:600}
+.seek svg{width:12px;height:12px}
+.links{gap:22px;flex-wrap:wrap;margin-top:23px;font-size:14px;color:var(--jade);font-weight:600}
+.links a{gap:5px}
+.links a:not(.button):hover{text-decoration:underline;text-underline-offset:4px}
+.links .button{gap:10px;background:#164f45;border-radius:7px;padding:9px 16px;color:#fff}
+.links .button:hover{background:#227463;box-shadow:0 3px 9px #15433a26}
+.links small{font-size:10px;font-weight:500;letter-spacing:.045em}
+footer.frame{border-top:1px solid var(--line);justify-content:space-between;margin-top:32px;padding-block:21px 27px;font-size:13px;color:var(--mute)}
+footer i{margin:0 7px;color:#9ba59b}
+html[lang=en] .brand{letter-spacing:0}
+html[lang=en] h1{font-weight:400;letter-spacing:-.045em;line-height:1.12;font-size:clamp(49px,5vw,68px);gap:18px}
+html[lang=en] h1 span{font-style:normal;font-size:31px;letter-spacing:.045em}
+html[lang=en] .topics{font-size:14px;letter-spacing:0;gap:10px}
+html[lang=en] .bio p{line-height:1.72;max-width:53ch;letter-spacing:0}
+html[lang=en] h2,html[lang=en] h3{letter-spacing:-.02em}
+html[lang=en] .writeup p{line-height:1.65}
+html[lang=en] .heading span{font-size:13px;letter-spacing:.06em}
+[hidden]{display:none!important}
+@media(max-width:1100px){
+ .frame{width:90%}.intro{grid-template-columns:1.2fr 1fr;padding:36px 0}
+ .project{grid-template-columns:1fr 1fr;gap:26px;padding:19px}.links{margin-top:16px;gap:15px}.seek{gap:14px}.writeup p{line-height:1.7;font-size:14.5px}
+ h3{font-size:28px}.bio p{font-size:16px}
+ html[lang=en] .topics{font-size:12.7px;gap:7px}
+}
+@media(max-width:880px){
+ .head{min-height:70px}nav{gap:20px}nav .github{display:none}
+ .intro{display:flex;align-items:flex-start;position:relative;padding:37px 0 33px}
+ .art{position:absolute;right:0;top:12px;width:35%;max-width:245px}
+ .bio p{max-width:100%;margin-top:30px}html[lang=en] .bio p{max-width:100%}
+ .project{display:block}.media{max-height:none}.writeup{padding:20px 5px 4px}.links{gap:22px}
+ .heading{margin-bottom:14px}html[lang=en] .topics{max-width:420px;line-height:1.4}
+ .links .button{padding:9px 14px}
+}
+@media(max-width:680px){
+ .brand{gap:8px;font-size:14px}.brand svg{width:29px;height:29px}.head{min-height:64px}
+ nav{font-size:13px;gap:14px}nav a:first-child{display:none}nav .lang{font-size:12px;padding:6px 12px}
+ .frame{width:89.5%}.intro{padding:33px 0 28px}.art{width:38%;top:16px;right:-3px}
+ h1,html[lang=en] h1{display:block;line-height:1.15;font-size:49px;max-width:62%}h1 span,html[lang=en] h1 span{display:block;margin-top:8px;font-size:25px}
+ .topics{margin:21px 0 10px;gap:12px;font-size:13px}.bio p{margin-top:0;font-size:15px;line-height:1.85}
+ html[lang=en] h1{font-size:clamp(30px,6.9vw,47px)}html[lang=en] h1 span{font-size:23px}
+ html[lang=en] .topics{display:block;max-width:none;line-height:1.7;font-size:13px}html[lang=en] .topics i{display:inline-block;vertical-align:middle;margin-inline:3px}
+ h2{font-size:22px}.heading{gap:12px}.heading span{font-size:10px}
+ .project{border-radius:14px;padding:12px}.writeup{padding:17px 4px 6px}h3{font-size:26px;margin:7px 0 10px}.type{font-size:12px}.writeup p{font-size:14px}
+ .play{padding:11px;gap:9px}.play b,.play time{font-size:12px;line-height:34px}.play span{width:34px;height:34px}
+ .play span svg{width:16px;height:16px}.links{gap:15px;font-size:13px}.links .button{padding:9px 11px;gap:6px}.seek button,.seek span{font-size:12px}
+ footer.frame{margin-top:6px;font-size:12px;padding:18px 0 28px}
+}
+@media(max-width:465px){
+ .art{width:43%;top:32px}.intro{padding-top:30px}
+ .links{gap:14px}.links small{display:none}html[lang=en] nav a:not(.lang){display:none}
+ html[lang=en] .art{top:22px}.links .button svg{width:14px}
+}
+@media(max-width:365px){.links{gap:9px;font-size:12px}.links a{gap:2px}.links .button{padding:8px}.seek{gap:8px}nav a:not(.lang){display:none}.art{top:40px}html[lang=en] h1{font-size:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.fallback{display:grid;place-items:center;height:100%;color:white;background:#14493e}
+@media(max-width:680px){h1 span,html[lang=en] h1 span{width:max-content}}
